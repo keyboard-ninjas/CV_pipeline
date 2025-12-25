@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Data
+data/
+*.csv
+*.json
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Models & Weights
+models/
+checkpoints/
+weights/
+best_model.pth
+
+# Logs
+logs/
+*.log
+wandb/
+runs/
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
